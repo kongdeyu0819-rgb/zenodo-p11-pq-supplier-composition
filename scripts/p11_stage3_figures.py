@@ -25,8 +25,8 @@ def read(name):
 
 # Fig1 / Fig2 - year distribution
 yr = read("year_distribution.csv")
-for ds, fname, n in [("medicines","Fig1_药品认证日期分布.png",564),
-                     ("vaccines","Fig2_疫苗认证日期分布.png",275)]:
+for ds, fname, n in [("medicines","Fig1_medicine_prequalification_dates.png",564),
+                     ("vaccines","Fig2_vaccine_prequalification_dates.png",275)]:
     rows = [r for r in yr if r["dataset"]==ds]
     years = [int(r["year"]) for r in rows]; vals=[int(r["n"]) for r in rows]
     fig, ax = plt.subplots(figsize=(9,4.2))
@@ -63,6 +63,6 @@ for ax,g,title,total in [(axes[0],mg,"药品（n=655）",655),(axes[1],vg,"疫�
     ax.text(0,-1.35,f"（不确定={g['uncertain']}条，单列不剔除）",ha="center",fontsize=8,color="#666666")
 fig.suptitle("WHO 预认证在册产品供应商国别构成（按产品条目加权）",fontsize=12)
 fig.tight_layout(rect=[0,0,1,0.93])
-p3=os.path.join(FIG,"Fig3_国别构成_药品疫苗分面.png"); fig.savefig(p3,dpi=160); plt.close(fig)
+p3=os.path.join(FIG,"Fig3_country_composition_medicines_vaccines.png"); fig.savefig(p3,dpi=160); plt.close(fig)
 print("->",p3)
 print("MED group:",mg,"  VAX group:",vg)
