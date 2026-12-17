@@ -12,7 +12,7 @@ import os
 import re
 import shutil
 
-BASE = "D:/D/我的论文/新设计全球卫生/论文P11_PQ供应商格局测量_2026-12-10"
+BASE = os.environ.get("P11_PAPER_ROOT", os.getcwd())
 V2 = os.path.join(BASE, "manuscript", "Manuscript_P11_Bulletin_v2.md")
 V3 = os.path.join(BASE, "manuscript", "Manuscript_P11_Bulletin_v3.md")
 CN = os.path.join(BASE, "交付_Word与中文版_2026-12-17", "Manuscript_P11_Bulletin_CN.md")
