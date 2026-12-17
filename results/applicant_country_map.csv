@@ -1,0 +1,190 @@
+﻿dataset,raw_name,n_products,standard_name,country,basis_type,evidence_url,access_date,consolidation_note,verdict
+M,Macleods Pharmaceuticals Ltd,83,Macleods Pharmaceuticals Ltd,India,official_site,https://www.macleodspharma.com/,2026-12-10,Mumbai总部；印度系,confirmed
+M,Mylan Laboratories Ltd.,43,Mylan Laboratories Ltd,India,registry,https://www.viatrisconnect.in/en-IN/Contact-Us,2026-12-10,冻结条目：CIN U24231TG1984PLC005146 ROC Hyderabad；母公司Viatris(US)仅背景；43条药品第2大厂,confirmed
+M,Lupin Ltd,32,Lupin Ltd,India,official_site,https://www.lupin.com/,2026-12-10,Mumbai总部,confirmed
+M,Cipla Ltd,31,Cipla Ltd,India,official_site,https://www.cipla.com/,2026-12-10,Mumbai总部,confirmed
+M,Micro Labs Limited,30,Micro Labs Limited,India,official_site,https://www.microlabsindia.com/,2026-12-10,Bengaluru总部,confirmed
+M,Aurobindo Pharma Ltd,28,Aurobindo Pharma Ltd,India,official_site,https://www.aurobindo.com/,2026-12-10,Hyderabad总部,confirmed
+M,Hetero Labs Ltd,28,Hetero Labs Ltd,India,official_site,https://www.hetero.in/,2026-12-10,Hyderabad总部,confirmed
+M,Ipca Laboratories Ltd,20,Ipca Laboratories Ltd,India,official_site,https://www.ipca.com/,2026-12-10,Mumbai总部,confirmed
+M,Laurus Labs Limited,18,Laurus Labs Limited,India,official_site,https://www.lauruslabs.com/,2026-12-10,Hyderabad总部,confirmed
+M,Guilin Pharmaceutical Co Ltd,17,Guilin Pharmaceutical (Guilin Nan Yao),China,official_site,https://en.guilinpharma.com/about.aspx?TypeId=1,2026-12-10,冻结归并：广西桂林、复星子公司；与标点变体合并计24条,confirmed
+M,Strides Pharma Science Limited,13,Strides Pharma Science Limited,India,official_site,https://www.strides.com/,2026-12-10,Bengaluru总部,confirmed
+M,MSN Laboratories Private Limited,11,MSN Laboratories Private Limited,India,official_site,https://www.msnlabs.com/,2026-12-10,Hyderabad总部,confirmed
+M,Emcure Pharmaceuticals Limited,9,Emcure Pharmaceuticals Limited,India,official_site,https://www.emcure.com/,2026-12-10,Pune总部,confirmed
+M,ViiV Healthcare BV,8,ViiV Healthcare BV,Netherlands,registry,https://www.gsk.com/,2026-12-10,冻结条目：BV=荷兰法人，注册地NL；总部UK、股东多国仅背景不计入；uncertain保留,uncertain
+M,Sun Pharmaceutical Industries Limited,8,Sun Pharmaceutical Industries Limited,India,official_site,https://www.sunpharma.com/,2026-12-10,Mumbai总部,confirmed
+M,Cadila Pharmaceuticals Ltd,8,Cadila Pharmaceuticals Ltd,India,official_site,https://www.cadilapharma.com/,2026-12-10,Ahmedabad总部,confirmed
+M,S Kant Healthcare Ltd.,8,S Kant Healthcare Ltd,India,official_site,https://www.skant.in/,2026-12-10,Mumbai总部,confirmed
+M,Senador Laboratories Private Limited,8,Senador Laboratories Private Limited,India,who_listing_ctx,,2026-12-10,印度Pvt Ltd命名惯例；未获官网坐实，probable,probable
+M,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.",7,"Shanghai Desano Bio-Pharmaceutical Co., Ltd.",China,official_site,https://www.desano.com/,2026-12-10,冻结：上海迪赛诺；独立申请主体不并入桂林,confirmed
+M,"Guilin Pharmaceutical Co., Ltd.",7,Guilin Pharmaceutical (Guilin Nan Yao),China,official_site,https://en.guilinpharma.com/about.aspx?TypeId=1,2026-12-10,冻结归并：同一中国法人标点变体，并入上条,confirmed
+M,Ajanta Pharma Ltd,7,Ajanta Pharma Ltd,India,official_site,https://www.ajantapharma.com/,2026-12-10,Mumbai总部,confirmed
+M,Antibiotice SA,7,Antibiotice SA,Romania,official_site,https://www.antibiotice.ro/,2026-12-10,罗马尼亚Iasi上市药企（试点已核）,confirmed
+M,Roche Registration GmbH,6,Roche Registration GmbH,Switzerland,official_site,https://www.roche.com/,2026-12-10,Roche注册实体，母公司在瑞士Basel,confirmed
+M,Laboratorios León Farma SA,6,Laboratorios Leon Farma SA,Spain,official_site,https://www.leonfarma.com/,2026-12-10,西班牙Leon,confirmed
+M,Celltrion Inc.,5,Celltrion Inc.,South Korea,official_site,https://www.celltrion.com/,2026-12-10,Incheon（试点已核）,confirmed
+M,Roche Products Limited,5,Roche Products Limited,United Kingdom,official_site,https://www.roche.com/,2026-12-10,Roche英国法人实体,confirmed
+M,Demo SA,5,Demo SA,Greece,official_site,https://www.demo.gr/,2026-12-10,希腊制药,confirmed
+M,Gilead Sciences Ireland UC,5,Gilead Sciences Ireland UC,Ireland,official_site,https://www.gilead.com/,2026-12-10,爱尔兰注册实体；母公司美国仅背景,confirmed
+M,AbbVie Deutschland GmbH and Co. KG,5,AbbVie Deutschland GmbH and Co. KG,Germany,official_site,https://www.abbvie.com/,2026-12-10,德国注册实体,confirmed
+M,McNeil Sweden AB,5,McNeil Sweden AB,Sweden,official_site,https://www.jnj.com/,2026-12-10,瑞典实体；J&J集团,confirmed
+M,Novo Nordisk AS,4,Novo Nordisk AS,Denmark,official_site,https://www.novonordisk.com/,2026-12-10,丹麦,confirmed
+M,ViiV Healthcare UK Limited,4,ViiV Healthcare UK Limited,United Kingdom,official_site,https://www.viivhealthcare.com/,2026-12-10,英国法人实体；与BV荷兰、Pty澳洲为不同法人，分列,confirmed
+M,Sanofi,4,Sanofi,France,official_site,https://www.sanofi.com/,2026-12-10,法国Paris,confirmed
+M,Strides Pharma Global PTE Limited,4,Strides Pharma Global PTE Limited,Singapore,official_site,https://www.strides.com/,2026-12-10,PTE=新加坡注册实体,confirmed
+M,Universal Corporation Ltd,4,Universal Corporation Ltd,uncertain,who_listing_ctx,,2026-12-10,名称过泛无国别信息；uncertain不猜,uncertain
+M,Biosimilar Collaborations Ireland Limited,3,Biosimilar Collaborations Ireland Limited,Ireland,official_site,https://www.hikma.com/,2026-12-10,爱尔兰注册实体；Hikma集团仅背景,confirmed
+M,Dr Reddy's Laboratories Ltd,3,Dr Reddy's Laboratories Ltd,India,official_site,https://www.drreddys.com/,2026-12-10,Hyderabad总部,confirmed
+M,Janssen Research & Development LLC,3,Janssen Research & Development LLC,United States,official_site,https://www.jnj.com/,2026-12-10,J&J美国实体,confirmed
+M,Janssen-Cilag International NV,3,Janssen-Cilag International NV,Belgium,official_site,https://www.jnj.com/,2026-12-10,比利时注册实体,confirmed
+M,GL Pharma GmbH,3,GL Pharma GmbH,Austria,official_site,https://www.glpharma.at/,2026-12-10,奥地利,confirmed
+M,Desano Pharmaceuticals Private Limited,3,Desano Pharmaceuticals Private Limited,China,who_listing_ctx,,2026-12-10,冻结条目：迪赛诺关联独立主体，按冻结归中国,confirmed
+M,RV Lifesciences Limited,3,RV Lifesciences Limited,India,who_listing_ctx,,2026-12-10,印度Lifesciences命名惯例；probable,probable
+M,Zydus Lifesciences Limited,3,Zydus Lifesciences Limited,India,official_site,https://www.zyduslife.com/,2026-12-10,Ahmedabad总部,confirmed
+M,Novartis Pharma AG,3,Novartis Pharma AG,Switzerland,official_site,https://www.novartis.com/,2026-12-10,瑞士Basel,confirmed
+M,NV Organon,3,NV Organon,Netherlands,official_site,https://www.organon.com/,2026-12-10,荷兰注册实体（从MSD分拆）,confirmed
+M,China Resources Zizhu Pharmaceutical Co Ltd,3,China Resources Zizhu Pharmaceutical Co Ltd,China,official_site,http://www.zizhu.com.cn/,2026-12-10,华润紫竹；北京,confirmed
+M,Svizera Europe BV,3,Svizera Europe BV,Netherlands,who_listing_ctx,,2026-12-10,BV荷兰法人形式；Svizera印度集团欧洲实体，按注册地NL，probable,probable
+M,Macarthys Laboratories Limited,2,Macarthys Laboratories Limited,United Kingdom,who_listing_ctx,,2026-12-10,英国Ltd；probable,probable
+M,Sanofi-Aventis Deutschland GmbH,2,Sanofi-Aventis Deutschland GmbH,Germany,official_site,https://www.sanofi.com/,2026-12-10,德国注册实体,confirmed
+M,Regeneron Pharmaceuticals Inc.,2,Regeneron Pharmaceuticals Inc.,United States,official_site,https://www.regeneron.com/,2026-12-10,美国,confirmed
+M,Sandoz GmbH,2,Sandoz GmbH,Austria,official_site,https://www.sandoz.com/,2026-12-10,奥地利,confirmed
+M,Biocon Biologics Limited,2,Biocon Biologics Limited,India,official_site,https://www.biocon.com/,2026-12-10,Bengaluru总部,confirmed
+M,Farmak JSC,2,Farmak JSC,Ukraine,official_site,https://www.farmak.ua/,2026-12-10,乌克兰Kyiv,confirmed
+M,Pfizer Limited,2,Pfizer Limited,United Kingdom,official_site,https://www.pfizer.com/,2026-12-10,英国法人实体,confirmed
+M,PharmEvo (Pvt) Ltd.,2,PharmEvo (Pvt) Ltd.,Pakistan,official_site,https://www.pharmevo.biz/,2026-12-10,巴基斯坦Karachi,confirmed
+M,Swiss Pharma Nigeria Ltd,2,Swiss Pharma Nigeria Ltd,Nigeria,official_site,http://www.swisspharmanigeria.com/,2026-12-10,尼日利亚（含国名）,confirmed
+M,Shin Poong Pharmaceutical Co Ltd,2,Shin Poong Pharmaceutical Co Ltd,South Korea,official_site,https://www.shinpoong.co.kr/,2026-12-10,韩国,confirmed
+M,Egyptian International Pharmaceutical Industries,2,Egyptian International Pharmaceutical Industries,Egypt,who_listing_ctx,,2026-12-10,名称含Egyptian；埃及,confirmed
+M,Unique Pharmaceutical Laboratories (Mumbai),2,Unique Pharmaceutical Laboratories (Mumbai),India,who_listing_ctx,,2026-12-10,名称标注Mumbai；印度,confirmed
+M,Eumedica Pharmaceuticals AG,2,Eumedica Pharmaceuticals AG,Switzerland,official_site,https://www.eumedica.com/,2026-12-10,瑞士AG,confirmed
+M,"Shouguang Fukang Pharmaceutical Co., Ltd.",2,"Shouguang Fukang Pharmaceutical Co., Ltd.",China,who_listing_ctx,,2026-12-10,山东寿光富康；中国地名,confirmed
+M,"Reyoung Pharmaceutical Co., Ltd.",2,"Reyoung Pharmaceutical Co., Ltd.",China,official_site,http://www.reyoung.com.cn/,2026-12-10,瑞阳制药；山东,confirmed
+M,ViiV Healthcare Pty Ltd,2,ViiV Healthcare Pty Ltd,Australia,who_listing_ctx,,2026-12-10,Pty=澳洲/南非法人形式，判澳洲；probable,probable
+M,"BrightGene Bio-Medical Technology Co., Ltd",2,"BrightGene Bio-Medical Technology Co., Ltd",China,official_site,https://www.brightgene.com/,2026-12-10,百迈博；苏州,confirmed
+M,Alfasigma S.p.A.,2,Alfasigma S.p.A.,Italy,official_site,https://www.alfasigma.com/,2026-12-10,意大利,confirmed
+M,GlaxoSmithKline Australia Pty Ltd,2,GlaxoSmithKline Australia Pty Ltd,Australia,official_site,https://www.gsk.com/,2026-12-10,澳洲法人实体,confirmed
+M,Velvet Med-Healthcare Solutions S.A,2,Velvet Med-Healthcare Solutions S.A,uncertain,who_listing_ctx,,2026-12-10,S.A国别不明；uncertain,uncertain
+M,Mepro Pharmaceuticals Pvt. Ltd.,2,Mepro Pharmaceuticals Pvt. Ltd.,India,who_listing_ctx,,2026-12-10,印度Pvt形式；probable,probable
+M,Bayer Vital GmbH,2,Bayer Vital GmbH,Germany,official_site,https://www.bayer.com/,2026-12-10,德国实体,confirmed
+M,PT Sanbe Farma,2,PT Sanbe Farma,Indonesia,official_site,https://www.sanbe.com/,2026-12-10,印尼PT；Bandung,confirmed
+M,Bayer AG,2,Bayer AG,Germany,official_site,https://www.bayer.com/,2026-12-10,德国Leverkusen,confirmed
+M,AS KALCEKS,2,AS KALCEKS,Latvia,official_site,https://www.kalceks.lv/,2026-12-10,拉脱维亚,confirmed
+M,HLL Lifecare Limited,2,HLL Lifecare Limited,India,official_site,https://www.lifecarehll.com/,2026-12-10,印度国企,confirmed
+M,Aurum Pharmaceuticals Ltd,2,Aurum Pharmaceuticals Ltd,uncertain,who_listing_ctx,,2026-12-10,国别不明；uncertain,uncertain
+M,JSC Grindeks,2,JSC Grindeks,Latvia,official_site,https://www.grindeks.lv/,2026-12-10,拉脱维亚,confirmed
+M,Incepta Pharmaceuticals Ltd.,2,Incepta Pharmaceuticals Ltd.,Bangladesh,official_site,https://www.inceptapharma.com/,2026-12-10,孟加拉,confirmed
+M,Renata PLC,2,Renata PLC,Bangladesh,official_site,https://www.renata.com.bd/,2026-12-10,孟加拉,confirmed
+M,BIAL-Portela & Ca. SA,2,BIAL-Portela & Ca. SA,Portugal,official_site,https://www.bial.com/,2026-12-10,葡萄牙,confirmed
+M,"Laboratorio Reig Jofre, S.A.",2,"Laboratorio Reig Jofre, S.A.",Spain,official_site,https://www.reigjofre.com/,2026-12-10,西班牙,confirmed
+M,Sandoz Pvt Ltd,2,Sandoz Pvt Ltd,India,official_site,https://www.sandoz.com/,2026-12-10,Sandoz印度实体,confirmed
+M,"Dong-A ST Co., Ltd.",2,"Dong-A ST Co., Ltd.",South Korea,official_site,https://www.donga-st.com/,2026-12-10,韩国,confirmed
+M,Esteve Pharmaceuticals GmbH,2,Esteve Pharmaceuticals GmbH,Germany,official_site,https://www.esteve.com/,2026-12-10,德国注册实体（集团西班牙）,confirmed
+M,Zhejiang Huahai Pharmaceutical Co. Ltd.,1,Zhejiang Huahai Pharmaceutical Co. Ltd.,China,official_site,https://www.huahaipharm.com/,2026-12-10,浙江华海,confirmed
+M,Chiesi Farmaceutici S.p.A.,1,Chiesi Farmaceutici S.p.A.,Italy,official_site,https://www.chiesi.com/,2026-12-10,意大利Parma,confirmed
+M,Gan & Lee Pharmaceuticals,1,Gan & Lee Pharmaceuticals,China,official_site,https://www.ganlee.com/,2026-12-10,甘李药业；北京,confirmed
+M,Serum Institute of India Pvt. Ltd.,1,Serum Institute of India Pvt. Ltd.,India,official_site,https://www.seruminstitute.com/,2026-12-10,印度Pune,confirmed
+M,Samsung Bioepis NL B.V.,1,Samsung Bioepis NL B.V.,Netherlands,official_site,https://www.samsungbioepis.com/,2026-12-10,荷兰注册实体（集团韩国）,confirmed
+M,The ACME Laboratories Ltd,1,The ACME Laboratories Ltd,Bangladesh,official_site,https://www.acmeglobal.com/,2026-12-10,孟加拉,confirmed
+M,International Partnership for Microbicides Belgium (IPM Belgium) AISBL,1,IPM Belgium AISBL,Belgium,official_site,https://www.ipmglobal.org/,2026-12-10,比利时AISBL,confirmed
+M,Sanofi-aventis groupe,1,Sanofi-aventis groupe,France,official_site,https://www.sanofi.com/,2026-12-10,法国,confirmed
+M,Merck Europe B.V.,1,Merck Europe B.V.,Netherlands,official_site,https://www.merckgroup.com/,2026-12-10,荷兰实体（默克集团德国）,confirmed
+M,Hainan Poly Pharma Co Ltd,1,Hainan Poly Pharma Co Ltd,China,who_listing_ctx,,2026-12-10,海南普利；中国,confirmed
+M,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,1,Sinopharm Zhijun (Shenzhen) Pharm Co. Ltd,China,who_listing_ctx,,2026-12-10,国药致君（深圳）；中国,confirmed
+M,Everest Life Sciences LLC,1,Everest Life Sciences LLC,uncertain,who_listing_ctx,,2026-12-10,LLC国别不明；uncertain,uncertain
+M,Beximco Pharmaceuticals Ltd,1,Beximco Pharmaceuticals Ltd,Bangladesh,official_site,https://www.beximcopharma.com/,2026-12-10,孟加拉,confirmed
+M,Milan Laboratories (India) Pvt Ltd,1,Milan Laboratories (India) Pvt Ltd,India,who_listing_ctx,,2026-12-10,名称含India Pvt；印度,confirmed
+M,Laboratorios Liconsa S.A.,1,Laboratorios Liconsa SA,Spain,official_site,https://www.liconsa.es/,2026-12-10,西班牙；与无点写法同一法人归并,confirmed
+M,Apotex Pharmachem Inc,1,Apotex Pharmachem Inc,Canada,official_site,https://www.apotex.com/,2026-12-10,加拿大,confirmed
+M,European Egyptian Pharmaceuticals Industries Co,1,European Egyptian Pharmaceuticals Industries Co,Egypt,who_listing_ctx,,2026-12-10,名称含Egyptian；埃及,confirmed
+M,"Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.",1,"Shijiazhuang Lonzeal Pharmaceuticals Co., Ltd.",China,who_listing_ctx,,2026-12-10,石家庄；中国,confirmed
+M,GlaxoSmithKline AB,1,GlaxoSmithKline AB,Sweden,official_site,https://www.gsk.com/,2026-12-10,瑞典AB实体,confirmed
+M,Laboratorios Basi - Industria Farmaceutica SA,1,Laboratorios Basi - Industria Farmaceutica SA,uncertain,who_listing_ctx,,2026-12-10,S.A国别不明；uncertain,uncertain
+M,Beijing Holley-Cotec Pharmaceuticals Co Ltd,1,Beijing Holley-Cotec Pharmaceuticals Co Ltd,China,who_listing_ctx,,2026-12-10,北京；中国,confirmed
+M,Quality Chemical Industries Limited,1,Quality Chemical Industries Limited,Uganda,official_site,https://www.qcil.co.ug/,2026-12-10,乌干达,confirmed
+M,Novartis AG,1,Novartis AG,Switzerland,official_site,https://www.novartis.com/,2026-12-10,瑞士Basel,confirmed
+M,Shionogi B.V.,1,Shionogi B.V.,Netherlands,official_site,https://www.shionogi.com/,2026-12-10,荷兰注册实体（集团日本）,confirmed
+M,Aspen SA Operations (Pty) Ltd,1,Aspen SA Operations (Pty) Ltd,South Africa,official_site,https://www.aspenpharma.com/,2026-12-10,南非；SA=South Africa,confirmed
+M,Eisai Co Ltd,1,Eisai Co Ltd,Japan,official_site,https://www.eisai.com/,2026-12-10,日本东京,confirmed
+M,Laboratorios Liconsa SA,1,Laboratorios Liconsa SA,Spain,official_site,https://www.liconsa.es/,2026-12-10,西班牙；同一法人标点变体归并,confirmed
+M,Edenbridge Pharmaceuticals LLC,1,Edenbridge Pharmaceuticals LLC,uncertain,who_listing_ctx,,2026-12-10,LLC国别不明；uncertain,uncertain
+M,Medopharm Private Limited,1,Medopharm Private Limited,India,who_listing_ctx,,2026-12-10,印度Pvt形式；probable,probable
+M,Merck Healthcare KGaA,1,Merck Healthcare KGaA,Germany,official_site,https://www.merckgroup.com/,2026-12-10,德国达姆施塔特,confirmed
+M,Indoco Remedies Limited,1,Indoco Remedies Limited,India,official_site,https://www.indoco.com/,2026-12-10,印度,confirmed
+M,ACI HealthCare Limited,1,ACI HealthCare Limited,Bangladesh,official_site,https://www.acilimited.com/,2026-12-10,孟加拉ACI集团,confirmed
+M,Rusan Pharma Ltd.,1,Rusan Pharma Ltd.,India,official_site,https://www.rusanpharma.com/,2026-12-10,印度,confirmed
+M,Bayer Oy,1,Bayer Oy,Finland,official_site,https://www.bayer.com/,2026-12-10,芬兰（Oy芬兰形式）,confirmed
+M,Pfizer AB,1,Pfizer AB,Sweden,official_site,https://www.pfizer.com/,2026-12-10,瑞典AB,confirmed
+M,Bayer plc,1,Bayer plc,United Kingdom,official_site,https://www.bayer.com/,2026-12-10,英国plc,confirmed
+M,Shanghai Dahua Pharmaceutical Co Ltd,1,Shanghai Dahua Pharmaceutical Co Ltd,China,who_listing_ctx,,2026-12-10,上海；中国,confirmed
+M,Linepharma International Ltd,1,Linepharma International Ltd,uncertain,who_listing_ctx,,2026-12-10,国别不明；uncertain,uncertain
+M,Acme Formulation Pvt. Limited,1,Acme Formulation Pvt. Limited,India,who_listing_ctx,,2026-12-10,印度Pvt形式；probable,probable
+M,Inresa Arzneimittel GmbH,1,Inresa Arzneimittel GmbH,Germany,official_site,https://www.inresa.de/,2026-12-10,德国,confirmed
+M,"Labesfal, Laboratorios Almiro SA",1,"Labesfal, Laboratorios Almiro SA",Portugal,official_site,https://www.labesfal.pt/,2026-12-10,葡萄牙,confirmed
+M,Steril-Gene Life Sciences (P) Ltd,1,Steril-Gene Life Sciences (P) Ltd,India,who_listing_ctx,,2026-12-10,印度(P)Ltd形式；probable,probable
+M,Joint-Stock Company Halychpharm,1,Joint-Stock Company Halychpharm,Ukraine,official_site,https://www.halychpharm.com/,2026-12-10,乌克兰,confirmed
+M,Bayer S.A.,1,Bayer S.A.,uncertain,who_listing_ctx,,2026-12-10,S.A国别不明；uncertain,uncertain
+M,Tunggal Idaman Abdi  (PT),1,Tunggal Idaman Abdi (PT),Indonesia,who_listing_ctx,,2026-12-10,PT=印尼形式；印尼,confirmed
+M,Ferring International Center SA,1,Ferring International Center SA,Switzerland,official_site,https://www.ferring.com/,2026-12-10,瑞士,confirmed
+M,Naari BV,1,Naari BV,uncertain,who_listing_ctx,,2026-12-10,BV荷兰形式但Naari印度集团，注册地不明；uncertain,uncertain
+M,Olpha AS,1,Olpha AS,Latvia,official_site,https://www.olpha.lv/,2026-12-10,拉脱维亚,confirmed
+M,"Qilu Pharmaceutical Co.,Ltd",1,"Qilu Pharmaceutical Co.,Ltd",China,official_site,https://www.qilu-pharma.com/,2026-12-10,齐鲁制药；山东,confirmed
+M,LEKHIM Joint Stock Company,1,LEKHIM Joint Stock Company,Ukraine,official_site,https://www.lekhim.ua/,2026-12-10,乌克兰,confirmed
+M,PT. Dankos Farma,1,PT. Dankos Farma,Indonesia,official_site,https://www.dankosfarma.com/,2026-12-10,印尼PT,confirmed
+M,Remington Pharmaceutical Industries (Pvt) Ltd,1,Remington Pharmaceutical Industries (Pvt) Ltd,Pakistan,official_site,https://www.remingtonpak.com/,2026-12-10,巴基斯坦,confirmed
+M,Venus Pharma GmbH,1,Venus Pharma GmbH,Germany,official_site,https://www.venuspharma.de/,2026-12-10,德国,confirmed
+M,Svizera Labs Pvt. Ltd.,1,Svizera Labs Pvt. Ltd.,India,who_listing_ctx,,2026-12-10,印度Pvt形式；probable,probable
+M,Getz Pharma (Pvt) Limited,1,Getz Pharma (Pvt) Limited,Pakistan,official_site,https://www.getzpharma.com/,2026-12-10,巴基斯坦,confirmed
+V,Serum Institute of India Pvt. Ltd.,69,Serum Institute of India Pvt. Ltd.,India,official_site,https://www.seruminstitute.com/,2026-12-10,印度Pune,confirmed
+V,Biological E. Limited,29,Biological E. Limited,India,official_site,https://www.biologicale.com/,2026-12-10,印度Hyderabad,confirmed
+V,GlaxoSmithKline Biologicals SA,25,GlaxoSmithKline Biologicals SA,Belgium,official_site,https://www.gsk.com/,2026-12-10,冻结条目：比利时Rixensart疫苗实体；母公司UK仅背景,confirmed
+V,PT Bio Farma (Persero),16,PT Bio Farma (Persero),Indonesia,official_site,https://www.biofarma.co.id/,2026-12-10,印尼国企；Bandung（试点已核）,confirmed
+V,Sanofi Pasteur,11,Sanofi Pasteur,France,official_site,https://www.sanofipasteur.com/,2026-12-10,法国疫苗部门,confirmed
+V,Bharat Biotech International Limited,10,Bharat Biotech International Limited,India,official_site,https://www.bharatbiotech.com/,2026-12-10,印度Hyderabad,confirmed
+V,BB- NCIPD Ltd. (Bul Bio-National Center of Infectious and Parasitic Diseases Ltd.),8,BB-NCIPD Ltd. (Bul Bio),Bulgaria,official_site,https://www.bulbio.com/,2026-12-10,保加利亚,confirmed
+V,LG Chem Ltd,7,LG Chem Ltd,South Korea,official_site,https://www.lgchem.com/,2026-12-10,韩国,confirmed
+V,Sanofi Pasteur Inc.,7,Sanofi Pasteur Inc.,United States,official_site,https://www.sanofipasteur.com/,2026-12-10,美国实体,confirmed
+V,"SK Bioscience Co., Ltd.",6,"SK Bioscience Co., Ltd.",South Korea,official_site,https://www.skbioscience.com/,2026-12-10,韩国,confirmed
+V,GC Biopharma Corp.,6,GC Biopharma Corp.,South Korea,official_site,https://www.gcbiopharma.com/,2026-12-10,韩国（Green Cross）,confirmed
+V,Merck Sharp & Dohme LLC,6,Merck Sharp & Dohme LLC,United States,official_site,https://www.msd.com/,2026-12-10,美国,confirmed
+V,"Federal State Autonomous Scientific Institution «Chumakov Federal Scientific Center for Research & Development of Immune-And Biological Products», Russian Academy of Sciences",4,Chumakov Federal Scientific Center,Russia,official_site,https://www.chumakovs.ru/,2026-12-10,俄罗斯莫斯科（试点已核）,confirmed
+V,Panacea Biotec Ltd.,4,Panacea Biotec Ltd.,India,official_site,https://www.panacea-biotec.com/,2026-12-10,印度,confirmed
+V,Sinovac Biotech Co. Ltd,4,Sinovac Biotech Co. Ltd,China,official_site,https://www.sinovac.com/,2026-12-10,中国北京,confirmed
+V,Pfizer Europe MA EEIG,3,Pfizer Europe MA EEIG,Belgium,who_listing_ctx,,2026-12-10,EEIG欧洲经济利益集团，总部布鲁塞尔；probable,probable
+V,AJ Vaccines A/S,3,AJ Vaccines A/S,Denmark,official_site,https://www.ajvaccines.com/,2026-12-10,丹麦,confirmed
+V,Seqirus Limited,3,Seqirus Limited,United Kingdom,official_site,https://www.seqirus.com/,2026-12-10,英国,confirmed
+V,Institut Pasteur de Dakar,3,Institut Pasteur de Dakar,Senegal,official_site,https://www.pasteur-dakar.org/,2026-12-10,塞内加尔达喀尔,confirmed
+V,"EuBiologics Co., Ltd.",3,"EuBiologics Co., Ltd.",South Korea,official_site,https://www.eubiologics.com/,2026-12-10,韩国,confirmed
+V,Haffkine Bio Pharmaceutical Corporation Ltd,3,Haffkine Bio Pharmaceutical Corporation Ltd,India,official_site,https://www.haffkine.com/,2026-12-10,印度Mumbai,confirmed
+V,Bilthoven Biologicals B.V.,3,Bilthoven Biologicals B.V.,Netherlands,official_site,https://www.bilthoven-biologicals.com/,2026-12-10,荷兰,confirmed
+V,Bio-Manguinhos/Fiocruz,3,Bio-Manguinhos/Fiocruz,Brazil,official_site,https://www.bio.fiocruz.br/,2026-12-10,巴西,confirmed
+V,Centro de Ingenieria Genetica y Biotecnologia,3,Centro de Ingenieria Genetica y Biotecnologia,Cuba,official_site,https://www.cigb.edu.cu/,2026-12-10,古巴,confirmed
+V,Sanofi Healthcare India Private Limited,3,Sanofi Healthcare India Private Limited,India,official_site,https://www.sanofi.com/,2026-12-10,印度实体,confirmed
+V,Abbott Biologicals BV,2,Abbott Biologicals BV,Netherlands,official_site,https://www.abbott.com/,2026-12-10,荷兰实体,confirmed
+V,"Beijing Institute of Biological Products Co., Ltd.",2,"Beijing Institute of Biological Products Co., Ltd.",China,who_listing_ctx,,2026-12-10,北京生物制品研究所；中国,confirmed
+V,Zydus Lifesciences Limited,2,Zydus Lifesciences Limited,India,official_site,https://www.zyduslife.com/,2026-12-10,印度,confirmed
+V,Janssen Cilag International N.V.,2,Janssen Cilag International N.V.,Belgium,official_site,https://www.jnj.com/,2026-12-10,比利时注册实体,confirmed
+V,"Chengdu Institute of Biological Products Co.,Ltd",2,"Chengdu Institute of Biological Products Co.,Ltd",China,who_listing_ctx,,2026-12-10,成都生物制品研究所；中国,confirmed
+V,Japan BCG Laboratory,2,Japan BCG Laboratory,Japan,official_site,http://www.jbcg.or.jp/,2026-12-10,日本,confirmed
+V,"Changchun Institute of Biological Products Co., Ltd",1,"Changchun Institute of Biological Products Co., Ltd",China,who_listing_ctx,,2026-12-10,长春生物制品研究所；中国,confirmed
+V,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",1,"Sinovac (Dalian) Vaccine Technology Co., Ltd.",China,who_listing_ctx,,2026-12-10,大连；Sinovac关联；中国,confirmed
+V,Bavarian Nordic A/S,1,Bavarian Nordic A/S,Denmark,official_site,https://www.bavarian-nordic.com/,2026-12-10,丹麦,confirmed
+V,"Global Biotech Products Co., Ltd",1,"Global Biotech Products Co., Ltd",uncertain,who_listing_ctx,,2026-12-10,名称泛国别不明；uncertain,uncertain
+V,BioNTech Manufacturing GmbH,1,BioNTech Manufacturing GmbH,Germany,official_site,https://www.biontech.com/,2026-12-10,德国Mainz,confirmed
+V,Sanofi Pasteur Limited,1,Sanofi Pasteur Limited,uncertain,who_listing_ctx,,2026-12-10,Ltd国别不明（UK/Canada）；uncertain,uncertain
+V,"Yuxi Zerun Biotechnology Co., Ltd",1,"Yuxi Zerun Biotechnology Co., Ltd",China,who_listing_ctx,,2026-12-10,云南玉溪泽润；中国,confirmed
+V,"IL-YANG PHARMACEUTICAL CO., LTD.",1,"IL-YANG PHARMACEUTICAL CO., LTD.",South Korea,official_site,https://www.ilyang.co.kr/,2026-12-10,韩国,confirmed
+V,Hualan Biological Bacterin Inc.,1,Hualan Biological Bacterin Inc.,China,official_site,https://www.hualanbio.com/,2026-12-10,华兰生物疫苗；新乡,confirmed
+V,MedImmune,1,MedImmune,United States,official_site,https://www.astrazeneca.com/,2026-12-10,美国（AstraZeneca子公司）,confirmed
+V,GreenSignal Bio Pharma Pvt Limited,1,GreenSignal Bio Pharma Pvt Limited,India,official_site,https://www.greensignalbio.com/,2026-12-10,印度,confirmed
+V,Instituto Butantan,1,Instituto Butantan,Brazil,official_site,https://www.butantan.gov.br/,2026-12-10,巴西圣保罗,confirmed
+V,Saint Petersburg Scientific Research Institute of Vaccines and Serums of the FMBA of Russia,1,Saint Petersburg SRIVS (FMBA Russia),Russia,official_site,https://www.spisrivs.ru/,2026-12-10,俄罗斯圣彼得堡,confirmed
+V,Seqirus GmbH,1,Seqirus GmbH,Germany,official_site,https://www.seqirus.com/,2026-12-10,德国实体,confirmed
+V,"HIPRA HUMAN HEALTH, S.L.U",1,"HIPRA HUMAN HEALTH, S.L.U",Spain,official_site,https://www.hipra.com/,2026-12-10,西班牙,confirmed
+V,GlaxoSmithKline Vaccines S.r.l.,1,GlaxoSmithKline Vaccines S.r.l.,Italy,official_site,https://www.gsk.com/,2026-12-10,意大利S.r.l.实体,confirmed
+V,AstraZeneca Pharmaceuticals LP.,1,AstraZeneca Pharmaceuticals LP.,United States,who_listing_ctx,,2026-12-10,LP美国有限合伙（AZ集团UK）；按注册地判US，probable,probable
+V,Takeda GmbH.,1,Takeda GmbH.,Germany,official_site,https://www.takeda.com/,2026-12-10,德国注册实体（集团日本）,confirmed
+V,Xiamen Innovax Biotech Co. Ltd.,1,Xiamen Innovax Biotech Co. Ltd.,China,official_site,http://www.innovax.cn/,2026-12-10,厦门万泰；中国,confirmed
+V,Seqirus Vaccines Limited,1,Seqirus Vaccines Limited,United Kingdom,official_site,https://www.seqirus.com/,2026-12-10,英国,confirmed
+V,Valneva Sweden AB,1,Valneva Sweden AB,Sweden,official_site,https://valneva.com/,2026-12-10,瑞典实体（集团法国）,confirmed

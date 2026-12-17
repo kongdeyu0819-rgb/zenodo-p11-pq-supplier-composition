@@ -1,0 +1,54 @@
+﻿dataset,country,n_firms,firm_share,denominator
+medicines,India,33,0.264,firms with country resolved
+medicines,China,15,0.12,firms with country resolved
+medicines,Germany,8,0.064,firms with country resolved
+medicines,United Kingdom,5,0.04,firms with country resolved
+medicines,Switzerland,5,0.04,firms with country resolved
+medicines,Netherlands,5,0.04,firms with country resolved
+medicines,Bangladesh,5,0.04,firms with country resolved
+medicines,South Korea,3,0.024,firms with country resolved
+medicines,Ukraine,3,0.024,firms with country resolved
+medicines,Pakistan,3,0.024,firms with country resolved
+medicines,Spain,3,0.024,firms with country resolved
+medicines,Sweden,3,0.024,firms with country resolved
+medicines,Indonesia,3,0.024,firms with country resolved
+medicines,Latvia,3,0.024,firms with country resolved
+medicines,Italy,2,0.016,firms with country resolved
+medicines,United States,2,0.016,firms with country resolved
+medicines,Austria,2,0.016,firms with country resolved
+medicines,Ireland,2,0.016,firms with country resolved
+medicines,Belgium,2,0.016,firms with country resolved
+medicines,France,2,0.016,firms with country resolved
+medicines,Egypt,2,0.016,firms with country resolved
+medicines,Australia,2,0.016,firms with country resolved
+medicines,Portugal,2,0.016,firms with country resolved
+medicines,Denmark,1,0.008,firms with country resolved
+medicines,Greece,1,0.008,firms with country resolved
+medicines,Nigeria,1,0.008,firms with country resolved
+medicines,Canada,1,0.008,firms with country resolved
+medicines,Singapore,1,0.008,firms with country resolved
+medicines,Uganda,1,0.008,firms with country resolved
+medicines,South Africa,1,0.008,firms with country resolved
+medicines,Japan,1,0.008,firms with country resolved
+medicines,Finland,1,0.008,firms with country resolved
+medicines,Romania,1,0.008,firms with country resolved
+vaccines,India,8,0.16,firms with country resolved
+vaccines,China,8,0.16,firms with country resolved
+vaccines,South Korea,5,0.1,firms with country resolved
+vaccines,United States,4,0.08,firms with country resolved
+vaccines,Belgium,3,0.06,firms with country resolved
+vaccines,Germany,3,0.06,firms with country resolved
+vaccines,Russia,2,0.04,firms with country resolved
+vaccines,Denmark,2,0.04,firms with country resolved
+vaccines,United Kingdom,2,0.04,firms with country resolved
+vaccines,Netherlands,2,0.04,firms with country resolved
+vaccines,Brazil,2,0.04,firms with country resolved
+vaccines,Bulgaria,1,0.02,firms with country resolved
+vaccines,France,1,0.02,firms with country resolved
+vaccines,Indonesia,1,0.02,firms with country resolved
+vaccines,Senegal,1,0.02,firms with country resolved
+vaccines,Cuba,1,0.02,firms with country resolved
+vaccines,Spain,1,0.02,firms with country resolved
+vaccines,Italy,1,0.02,firms with country resolved
+vaccines,Japan,1,0.02,firms with country resolved
+vaccines,Sweden,1,0.02,firms with country resolved

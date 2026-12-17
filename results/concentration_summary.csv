@@ -1,0 +1,10 @@
+﻿dataset,denominator,n_products,n_legal_entities,metric,value,value_x10000
+medicines,all 655 rows,655,136,HHI_sum_sq,0.037147,371.5
+medicines,all 655 rows,655,136,CR4,0.28855,
+medicines,all 655 rows,655,136,CR8,0.456489,
+medicines,dated 564 rows (86.1%),564,127,HHI_sum_sq,0.035675,356.7
+medicines,dated 564 rows (86.1%),564,127,CR4,0.292553,
+medicines,dated 564 rows (86.1%),564,127,CR8,0.455674,
+vaccines,all 275 productReference (date 100%),275,52,HHI_sum_sq,0.094638,946.4
+vaccines,all 275 productReference (date 100%),275,52,CR4,0.505455,
+vaccines,all 275 productReference (date 100%),275,52,CR8,0.636364,

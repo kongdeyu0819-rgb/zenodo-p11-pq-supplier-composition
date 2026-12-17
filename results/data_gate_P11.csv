@@ -1,0 +1,19 @@
+﻿gate_item,expected,observed,status,note
+hash_meds_csv,e5acb971cf9c025ffb9278bb7e417f16e40fca2b8702b45f01f07b87e8107c5a,e5acb971cf9c025ffb9278bb7e417f16e40fca2b8702b45f01f07b87e8107c5a,PASS,pq_meds_export.csv
+hash_vax_tgz,ce7ddeeab3fa3ed2daa1bfbff886c7f634355146e22e91f2498d72782e6e8d5e,ce7ddeeab3fa3ed2daa1bfbff886c7f634355146e22e91f2498d72782e6e8d5e,PASS,vax_package.tgz
+meds_rows,655,655,PASS,
+meds_columns,8,8,PASS,"WHO Reference Number|INN, Dosage Form and Strength|Product Type|Therapeutic Area|Applicant|Dosage Form|Basis of Listing|Date of Prequalification"
+meds_therapeutic_areas,16,16,PASS,
+meds_applicants_distinct,137,137,PASS,
+meds_date_nonempty,564,564,PASS,86.1% of 655
+meds_year_min,2002,2002,PASS,
+meds_year_max,2026,2026,PASS,
+meds_alt_listing_note,informational,77,PASS,alternative-listing rows (mostly no date)
+vax_prequal_records,275,275,PASS,
+vax_manufacturers_distinct,52,52,PASS,
+vax_vaccineType_codes,47,47,PASS,
+vax_vaccineType_displays,57,57,PASS,
+vax_year_min,1987,1987,PASS,
+vax_year_max,2025,2025,PASS,
+vax_commercialName_distinct,169 (non-unique),169,PASS,use productReference as unit
+vax_productReference_distinct,275,275,PASS,analysis unit

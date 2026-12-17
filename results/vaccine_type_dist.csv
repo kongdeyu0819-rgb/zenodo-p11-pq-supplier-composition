@@ -1,0 +1,58 @@
+﻿dataset,stratum,n_products,share,denominator
+vaccines,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b,18,0.065455,all 275
+vaccines,"Influenza, seasonal (Trivalent)",14,0.050909,all 275
+vaccines,Hepatitis B,13,0.047273,all 275
+vaccines,Polio Vaccine - Oral (OPV) Bivalent Types 1 and 3,12,0.043636,all 275
+vaccines,Polio Vaccine - Inactivated (IPV),12,0.043636,all 275
+vaccines,Yellow Fever,11,0.04,all 275
+vaccines,Tetanus Toxoid,11,0.04,all 275
+vaccines,"Rotavirus (live, attenuated)",11,0.04,all 275
+vaccines,Diphtheria-Tetanus (reduced antigen content),10,0.036364,all 275
+vaccines,"Influenza, Pandemic (H1N1)",10,0.036364,all 275
+vaccines,"Influenza, seasonal (Quadrivalent)",9,0.032727,all 275
+vaccines,Pneumococcal (conjugate),8,0.029091,all 275
+vaccines,BCG,7,0.025455,all 275
+vaccines,"Measles, Mumps and Rubella",7,0.025455,all 275
+vaccines,Measles and Rubella,7,0.025455,all 275
+vaccines,Measles,6,0.021818,all 275
+vaccines,Diphtheria-Tetanus,6,0.021818,all 275
+vaccines,Typhoid (Conjugate),6,0.021818,all 275
+vaccines,Diphtheria-Tetanus-Pertussis (whole cell),6,0.021818,all 275
+vaccines,Polio Vaccine - Inactivated Sabin (sIPV),5,0.018182,all 275
+vaccines,cholera: inactivated oral,5,0.018182,all 275
+vaccines,Varicella,4,0.014545,all 275
+vaccines,Rotavirus,4,0.014545,all 275
+vaccines,Rubella,4,0.014545,all 275
+vaccines,Polio Vaccine - Oral (OPV) Monovalent Type 2,4,0.014545,all 275
+vaccines,Human Papillomavirus (Bivalent),4,0.014545,all 275
+vaccines,Polio Vaccine - Oral (OPV) Monovalent Type 1,4,0.014545,all 275
+vaccines,Polio Vaccine - Oral (OPV) Trivalent,4,0.014545,all 275
+vaccines,Hepatitis B (Paediatric),3,0.010909,all 275
+vaccines,"Japanese Encephalitis Vaccine (live, attenuated)",3,0.010909,all 275
+vaccines,Polio Vaccine - Novel Oral (nOPV) Type 2,3,0.010909,all 275
+vaccines,Malaria,3,0.010909,all 275
+vaccines,Rabies,3,0.010909,all 275
+vaccines,Meningococcal ACYW-135 (conjugate vaccine),3,0.010909,all 275
+vaccines,Haemophilus influenzae type b,3,0.010909,all 275
+vaccines,Japanese Encephalitis Vaccine (Inactivated) (3µg Pediatric),2,0.007273,all 275
+vaccines,Diphtheria-Tetanus-Pertussis (whole cell)-Hepatitis B-Haemophilus influenzae type b-Polio (Inactivated),2,0.007273,all 275
+vaccines,Covid-19,2,0.007273,all 275
+vaccines,Diphtheria-Tetanus-Pertussis (acellular),2,0.007273,all 275
+vaccines,Menigococcal ACYWX (Polysaccharide conjugate),2,0.007273,all 275
+vaccines,Polio Vaccine - Oral (OPV) Monovalent Type 3,2,0.007273,all 275
+vaccines,Japanese Encephalitis Vaccine (Inactivated) 6µg,2,0.007273,all 275
+vaccines,"Dengue Tetravalent (live, attenuated)",2,0.007273,all 275
+vaccines,"Hepatitis A (Human Diploid Cell), Inactivated (Adult)",2,0.007273,all 275
+vaccines,"Hepatitis A (Human Diploid Cell), Inactivated (Paediatric)",2,0.007273,all 275
+vaccines,Smallpox and Mpox vaccine (Live Modified Vaccinia Virus Ankara),1,0.003636,all 275
+vaccines,Diphtheria-Tetanus-Pertussis (whole cell)-Haemophilus influenzae type b,1,0.003636,all 275
+vaccines,Meningococcal A Conjugate 10 µg,1,0.003636,all 275
+vaccines,Human Papillomavirus (Quadrivalent),1,0.003636,all 275
+vaccines,Meningococcal A Conjugate 5 µg,1,0.003636,all 275
+vaccines,Human Papillomavirus (Ninevalent),1,0.003636,all 275
+vaccines,Ebola vaccine (Ad26.ZEBOV-GP [recombinant]),1,0.003636,all 275
+vaccines,Meningococcal ACYW-135 Tetanus Toxoid (conjugate vaccine),1,0.003636,all 275
+vaccines,"Influenza, Pandemic (H5N1)",1,0.003636,all 275
+vaccines,"Ebola Zaire (rVSV∆G-ZEBOV-GP, live attenuated)",1,0.003636,all 275
+vaccines,Diphtheria-Tetanus-Pertussis (acellular)-Hepatitis B-Haemophilus influenzae type b-Polio (Inactivated),1,0.003636,all 275
+vaccines,Ebola vaccine (MVA-BN-Filo [recombinant]),1,0.003636,all 275

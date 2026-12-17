@@ -1,0 +1,7 @@
+﻿dataset,verdict,n_firms,share_of_firms,n_firms_total
+medicines,confirmed,117,0.854015,137
+medicines,probable,10,0.072993,137
+medicines,uncertain,10,0.072993,137
+vaccines,confirmed,48,0.923077,52
+vaccines,probable,2,0.038462,52
+vaccines,uncertain,2,0.038462,52

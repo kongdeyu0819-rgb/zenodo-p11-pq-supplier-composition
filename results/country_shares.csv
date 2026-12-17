@@ -1,0 +1,56 @@
+﻿dataset,country,n_products,product_share,n_firms,primary_basis
+medicines,India,412,0.629008,33,product-weighted
+medicines,China,51,0.077863,15,product-weighted
+medicines,Netherlands,17,0.025954,5,product-weighted
+medicines,Germany,16,0.024427,8,product-weighted
+medicines,uncertain,15,0.022901,,product-weighted
+medicines,United Kingdom,14,0.021374,5,product-weighted
+medicines,Switzerland,13,0.019847,5,product-weighted
+medicines,Spain,10,0.015267,3,product-weighted
+medicines,South Korea,9,0.01374,3,product-weighted
+medicines,Ireland,8,0.012214,2,product-weighted
+medicines,Bangladesh,7,0.010687,5,product-weighted
+medicines,Sweden,7,0.010687,3,product-weighted
+medicines,Romania,7,0.010687,1,product-weighted
+medicines,United States,5,0.007634,2,product-weighted
+medicines,Austria,5,0.007634,2,product-weighted
+medicines,Greece,5,0.007634,1,product-weighted
+medicines,France,5,0.007634,2,product-weighted
+medicines,Latvia,5,0.007634,3,product-weighted
+medicines,Denmark,4,0.006107,1,product-weighted
+medicines,Ukraine,4,0.006107,3,product-weighted
+medicines,Pakistan,4,0.006107,3,product-weighted
+medicines,Belgium,4,0.006107,2,product-weighted
+medicines,Australia,4,0.006107,2,product-weighted
+medicines,Singapore,4,0.006107,1,product-weighted
+medicines,Indonesia,4,0.006107,3,product-weighted
+medicines,Italy,3,0.00458,2,product-weighted
+medicines,Egypt,3,0.00458,2,product-weighted
+medicines,Portugal,3,0.00458,2,product-weighted
+medicines,Nigeria,2,0.003053,1,product-weighted
+medicines,Canada,1,0.001527,1,product-weighted
+medicines,Uganda,1,0.001527,1,product-weighted
+medicines,South Africa,1,0.001527,1,product-weighted
+medicines,Japan,1,0.001527,1,product-weighted
+medicines,Finland,1,0.001527,1,product-weighted
+vaccines,India,121,0.44,8,product-weighted
+vaccines,Belgium,30,0.109091,3,product-weighted
+vaccines,South Korea,23,0.083636,5,product-weighted
+vaccines,Indonesia,16,0.058182,1,product-weighted
+vaccines,United States,15,0.054545,4,product-weighted
+vaccines,China,13,0.047273,8,product-weighted
+vaccines,France,11,0.04,1,product-weighted
+vaccines,Bulgaria,8,0.029091,1,product-weighted
+vaccines,Russia,5,0.018182,2,product-weighted
+vaccines,Netherlands,5,0.018182,2,product-weighted
+vaccines,Denmark,4,0.014545,2,product-weighted
+vaccines,United Kingdom,4,0.014545,2,product-weighted
+vaccines,Brazil,4,0.014545,2,product-weighted
+vaccines,Senegal,3,0.010909,1,product-weighted
+vaccines,Germany,3,0.010909,3,product-weighted
+vaccines,Cuba,3,0.010909,1,product-weighted
+vaccines,uncertain,2,0.007273,,product-weighted
+vaccines,Japan,2,0.007273,1,product-weighted
+vaccines,Spain,1,0.003636,1,product-weighted
+vaccines,Italy,1,0.003636,1,product-weighted
+vaccines,Sweden,1,0.003636,1,product-weighted

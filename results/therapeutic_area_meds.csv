@@ -1,0 +1,18 @@
+﻿dataset,stratum,n_products,share,denominator
+medicines,HIV/AIDS,254,0.387786,all 655
+medicines,Tuberculosis,127,0.193893,all 655
+medicines,Malaria,103,0.157252,all 655
+medicines,Reproductive health,62,0.094656,all 655
+medicines,Covid-19,19,0.029008,all 655
+medicines,Neglected tropical diseases,19,0.029008,all 655
+medicines,Oncology,18,0.027481,all 655
+medicines,Hepatitis B and C,18,0.027481,all 655
+medicines,Influenza,9,0.01374,all 655
+medicines,Diabetes,7,0.010687,all 655
+medicines,Diarrhoea,6,0.00916,all 655
+medicines,Disorders caused by tobacco use,5,0.007634,all 655
+medicines,Apnoea,3,0.00458,all 655
+medicines,Ebola Virus Disease,2,0.003053,all 655
+medicines,TB skin tests,1,0.001527,all 655
+medicines,Multi-drug resistant bacterial infections,1,0.001527,all 655
+medicines,(blank),1,0.001527,all 655
